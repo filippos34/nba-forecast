@@ -1,0 +1,153 @@
+{
+ "generated_at": "2026-12-05T22:38:32+00:00",
+ "date": "2026-12-05",
+ "early_label_games": 10,
+ "games": [
+  {
+   "game_id": 401909452,
+   "tip_utc": "2026-12-06T00:30:00Z",
+   "home": "DET",
+   "away": "BOS",
+   "neutral": false,
+   "model_p_home": 0.3378,
+   "model_spread_home": 5.7,
+   "model_as_of": "2026-12-05T22:38:32+00:00",
+   "injury_report_at": "2026-12-05T22:30:00+00:00",
+   "injuries": [
+    {
+     "team": "DET",
+     "player": "Cade Cunningham",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 41.4
+    },
+    {
+     "team": "DET",
+     "player": "Jalen Duren",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 29.9
+    },
+    {
+     "team": "DET",
+     "player": "Taurean Prince",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 29.6
+    },
+    {
+     "team": "DET",
+     "player": "Isaac Jones",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 5.2
+    },
+    {
+     "team": "DET",
+     "player": "Ugonna Onyenso",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 0.0
+    }
+   ],
+   "home_games": 20,
+   "away_games": 21,
+   "early_estimate": false,
+   "pre_report": false
+  },
+  {
+   "game_id": 401909453,
+   "tip_utc": "2026-12-06T03:00:00Z",
+   "home": "POR",
+   "away": "MEM",
+   "neutral": false,
+   "model_p_home": 0.7983,
+   "model_spread_home": -11.4,
+   "model_as_of": "2026-12-05T22:38:32+00:00",
+   "injury_report_at": "2026-12-05T22:30:00+00:00",
+   "injuries": [
+    {
+     "team": "POR",
+     "player": "Jrue Holiday",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 36.6
+    },
+    {
+     "team": "POR",
+     "player": "Damian Lillard",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 32.1
+    },
+    {
+     "team": "POR",
+     "player": "Robert Williams III",
+     "status": "Available",
+     "p_plays": 0.79,
+     "proj_min": 20.1
+    },
+    {
+     "team": "POR",
+     "player": "Shaedon Sharpe",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 16.6
+    },
+    {
+     "team": "POR",
+     "player": "Vit Krejci",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 10.4
+    },
+    {
+     "team": "MEM",
+     "player": "GG Jackson",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 25.1
+    },
+    {
+     "team": "MEM",
+     "player": "Jerami Grant",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 24.8
+    },
+    {
+     "team": "MEM",
+     "player": "Scotty Pippen Jr.",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 21.2
+    },
+    {
+     "team": "MEM",
+     "player": "Cameron Boozer",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 0.0
+    },
+    {
+     "team": "MEM",
+     "player": "Karim Lopez",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 0.0
+    },
+    {
+     "team": "MEM",
+     "player": "Richie Saunders",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 0.0
+    }
+   ],
+   "home_games": 21,
+   "away_games": 22,
+   "early_estimate": false,
+   "pre_report": false
+  }
+ ]
+}
