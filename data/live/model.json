@@ -1,0 +1,236 @@
+{
+ "generated_at": "2026-12-19T11:01:56+00:00",
+ "date": "2026-12-19",
+ "early_label_games": 10,
+ "games": [
+  {
+   "game_id": 401910145,
+   "tip_utc": "2026-12-19T23:00:00Z",
+   "home": "CHA",
+   "away": "POR",
+   "neutral": false,
+   "model_p_home": 0.3719,
+   "model_spread_home": 4.4,
+   "model_as_of": "2026-12-19T11:01:56+00:00",
+   "injury_report_at": "2026-12-19T11:00:00+00:00",
+   "injuries": [
+    {
+     "team": "POR",
+     "player": "Jrue Holiday",
+     "status": "Questionable",
+     "p_plays": 0.54,
+     "proj_min": 36.6
+    },
+    {
+     "team": "POR",
+     "player": "Damian Lillard",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 32.1
+    },
+    {
+     "team": "POR",
+     "player": "Shaedon Sharpe",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 16.6
+    },
+    {
+     "team": "POR",
+     "player": "Vit Krejci",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 10.4
+    },
+    {
+     "team": "POR",
+     "player": "John Tonje",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 8.4
+    },
+    {
+     "team": "POR",
+     "player": "Chris Youngblood",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 6.2
+    }
+   ],
+   "home_games": 26,
+   "away_games": 27,
+   "early_estimate": false,
+   "pre_report": false
+  },
+  {
+   "game_id": 401910146,
+   "tip_utc": "2026-12-20T00:00:00Z",
+   "home": "ATL",
+   "away": "ORL",
+   "neutral": false,
+   "model_p_home": 0.4815,
+   "model_spread_home": 0.6,
+   "model_as_of": "2026-12-19T11:01:56+00:00",
+   "injury_report_at": "2026-12-19T11:00:00+00:00",
+   "injuries": [
+    {
+     "team": "ATL",
+     "player": "Jalen Johnson",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 34.3
+    },
+    {
+     "team": "ATL",
+     "player": "CJ McCollum",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 30.8
+    },
+    {
+     "team": "ATL",
+     "player": "Asa Newell",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 10.7
+    },
+    {
+     "team": "ATL",
+     "player": "Mouhamed Gueye",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 10.5
+    },
+    {
+     "team": "ATL",
+     "player": "Aaron Wiggins",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 6.7
+    },
+    {
+     "team": "ATL",
+     "player": "Henri Veesaar",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 0.0
+    }
+   ],
+   "home_games": 26,
+   "away_games": 26,
+   "early_estimate": false,
+   "pre_report": false
+  },
+  {
+   "game_id": 401910147,
+   "tip_utc": "2026-12-20T01:00:00Z",
+   "home": "DAL",
+   "away": "CHI",
+   "neutral": false,
+   "model_p_home": 0.5857,
+   "model_spread_home": -2.9,
+   "model_as_of": "2026-12-19T11:01:56+00:00",
+   "injury_report_at": "2026-12-19T11:00:00+00:00",
+   "injuries": [
+    {
+     "team": "DAL",
+     "player": "Kyrie Irving",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 36.0
+    },
+    {
+     "team": "DAL",
+     "player": "P.J. Washington",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 31.4
+    },
+    {
+     "team": "DAL",
+     "player": "Caleb Martin",
+     "status": "Available",
+     "p_plays": 0.79,
+     "proj_min": 18.0
+    },
+    {
+     "team": "DAL",
+     "player": "Dereck Lively II",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 17.1
+    },
+    {
+     "team": "DAL",
+     "player": "Jett Howard",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 10.5
+    },
+    {
+     "team": "DAL",
+     "player": "Tarik Biberovic",
+     "status": "Doubtful",
+     "p_plays": 0.02,
+     "proj_min": 0.0
+    }
+   ],
+   "home_games": 26,
+   "away_games": 27,
+   "early_estimate": false,
+   "pre_report": false
+  },
+  {
+   "game_id": 401910148,
+   "tip_utc": "2026-12-20T02:00:00Z",
+   "home": "DEN",
+   "away": "LAL",
+   "neutral": false,
+   "model_p_home": 0.8433,
+   "model_spread_home": -13.7,
+   "model_as_of": "2026-12-19T11:01:56+00:00",
+   "injury_report_at": "2026-12-19T11:00:00+00:00",
+   "injuries": [
+    {
+     "team": "DEN",
+     "player": "Rui Hachimura",
+     "status": "Questionable",
+     "p_plays": 0.54,
+     "proj_min": 38.9
+    },
+    {
+     "team": "DEN",
+     "player": "Kris Dunn",
+     "status": "Questionable",
+     "p_plays": 0.54,
+     "proj_min": 25.6
+    },
+    {
+     "team": "DEN",
+     "player": "Derrick Jones Jr.",
+     "status": "Questionable",
+     "p_plays": 0.54,
+     "proj_min": 24.4
+    },
+    {
+     "team": "DEN",
+     "player": "Cam Whitmore",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 17.2
+    },
+    {
+     "team": "DEN",
+     "player": "Trevon Brazile",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 0.0
+    }
+   ],
+   "home_games": 25,
+   "away_games": 27,
+   "early_estimate": false,
+   "pre_report": false
+  }
+ ]
+}
