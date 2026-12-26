@@ -1,0 +1,703 @@
+{
+ "generated_at": "2026-12-26T11:00:20+00:00",
+ "date": "2026-12-26",
+ "early_label_games": 10,
+ "games": [
+  {
+   "game_id": 401910187,
+   "tip_utc": "2026-12-26T18:00:00Z",
+   "home": "WSH",
+   "away": "POR",
+   "neutral": false,
+   "model_p_home": 0.2539,
+   "model_spread_home": 9.0,
+   "model_as_of": "2026-12-26T11:00:20+00:00",
+   "injury_report_at": "2026-12-26T11:00:00+00:00",
+   "injuries": [
+    {
+     "team": "WSH",
+     "player": "Anthony Davis",
+     "status": "Questionable",
+     "p_plays": 0.54,
+     "proj_min": 33.3
+    },
+    {
+     "team": "WSH",
+     "player": "Jamir Watkins",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 24.7
+    },
+    {
+     "team": "WSH",
+     "player": "Justin Champagnie",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 24.0
+    },
+    {
+     "team": "WSH",
+     "player": "Kyshawn George",
+     "status": "Questionable",
+     "p_plays": 0.54,
+     "proj_min": 20.1
+    },
+    {
+     "team": "WSH",
+     "player": "Tristan Vukcevic",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 17.5
+    },
+    {
+     "team": "POR",
+     "player": "Damian Lillard",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 32.1
+    },
+    {
+     "team": "POR",
+     "player": "Ja Morant",
+     "status": "Available",
+     "p_plays": 0.79,
+     "proj_min": 26.1
+    },
+    {
+     "team": "POR",
+     "player": "Shaedon Sharpe",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 16.6
+    },
+    {
+     "team": "POR",
+     "player": "Vit Krejci",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 10.4
+    },
+    {
+     "team": "POR",
+     "player": "Chris Youngblood",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 6.2
+    }
+   ],
+   "home_games": 31,
+   "away_games": 30,
+   "early_estimate": false,
+   "pre_report": false
+  },
+  {
+   "game_id": 401910188,
+   "tip_utc": "2026-12-26T20:30:00Z",
+   "home": "ATL",
+   "away": "CHA",
+   "neutral": false,
+   "model_p_home": 0.5443,
+   "model_spread_home": -1.5,
+   "model_as_of": "2026-12-26T11:00:20+00:00",
+   "injury_report_at": "2026-12-26T11:00:00+00:00",
+   "injuries": [
+    {
+     "team": "ATL",
+     "player": "Jalen Johnson",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 34.3
+    },
+    {
+     "team": "ATL",
+     "player": "CJ McCollum",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 30.8
+    },
+    {
+     "team": "ATL",
+     "player": "Asa Newell",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 10.7
+    },
+    {
+     "team": "ATL",
+     "player": "Mouhamed Gueye",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 10.5
+    },
+    {
+     "team": "ATL",
+     "player": "Aaron Wiggins",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 6.7
+    },
+    {
+     "team": "ATL",
+     "player": "Henri Veesaar",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 0.0
+    },
+    {
+     "team": "CHA",
+     "player": "Kon Knueppel",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 30.9
+    },
+    {
+     "team": "CHA",
+     "player": "Moussa Diabate",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 26.4
+    },
+    {
+     "team": "CHA",
+     "player": "Grayson Allen",
+     "status": "Questionable",
+     "p_plays": 0.54,
+     "proj_min": 21.6
+    },
+    {
+     "team": "CHA",
+     "player": "Coby White",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 18.9
+    }
+   ],
+   "home_games": 29,
+   "away_games": 29,
+   "early_estimate": false,
+   "pre_report": false
+  },
+  {
+   "game_id": 401910189,
+   "tip_utc": "2026-12-26T22:00:00Z",
+   "home": "UTAH",
+   "away": "IND",
+   "neutral": false,
+   "model_p_home": 0.5521,
+   "model_spread_home": -1.8,
+   "model_as_of": "2026-12-26T11:00:20+00:00",
+   "injury_report_at": "2026-12-26T11:00:00+00:00",
+   "injuries": [
+    {
+     "team": "UTAH",
+     "player": "Lauri Markkanen",
+     "status": "Questionable",
+     "p_plays": 0.54,
+     "proj_min": 29.2
+    },
+    {
+     "team": "UTAH",
+     "player": "Jusuf Nurkic",
+     "status": "Questionable",
+     "p_plays": 0.54,
+     "proj_min": 28.4
+    },
+    {
+     "team": "UTAH",
+     "player": "Josh Green",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 10.9
+    },
+    {
+     "team": "UTAH",
+     "player": "Harrison Ingram",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 5.0
+    },
+    {
+     "team": "UTAH",
+     "player": "Kobe Bufkin",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 4.8
+    },
+    {
+     "team": "UTAH",
+     "player": "Jonas Aidoo",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 0.0
+    },
+    {
+     "team": "UTAH",
+     "player": "Darryn Peterson",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 0.0
+    },
+    {
+     "team": "IND",
+     "player": "Tyrese Haliburton",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 31.6
+    },
+    {
+     "team": "IND",
+     "player": "Quenton Jackson",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 21.9
+    },
+    {
+     "team": "IND",
+     "player": "Ben Sheppard",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 20.3
+    }
+   ],
+   "home_games": 31,
+   "away_games": 30,
+   "early_estimate": false,
+   "pre_report": false
+  },
+  {
+   "game_id": 401910190,
+   "tip_utc": "2026-12-26T23:00:00Z",
+   "home": "BKN",
+   "away": "NO",
+   "neutral": false,
+   "model_p_home": 0.433,
+   "model_spread_home": 2.3,
+   "model_as_of": "2026-12-26T11:00:20+00:00",
+   "injury_report_at": "2026-12-26T11:00:00+00:00",
+   "injuries": [
+    {
+     "team": "BKN",
+     "player": "Drake Powell",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 28.3
+    },
+    {
+     "team": "BKN",
+     "player": "Ben Saraf",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 27.3
+    },
+    {
+     "team": "BKN",
+     "player": "Nolan Traore",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 22.7
+    },
+    {
+     "team": "BKN",
+     "player": "Chaney Johnson",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 19.8
+    },
+    {
+     "team": "NO",
+     "player": "Julian Reese",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 30.3
+    },
+    {
+     "team": "NO",
+     "player": "Bennedict Mathurin",
+     "status": "Questionable",
+     "p_plays": 0.54,
+     "proj_min": 25.0
+    },
+    {
+     "team": "NO",
+     "player": "Karlo Matkovic",
+     "status": "Questionable",
+     "p_plays": 0.54,
+     "proj_min": 18.7
+    },
+    {
+     "team": "NO",
+     "player": "AJ Johnson",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 12.2
+    },
+    {
+     "team": "NO",
+     "player": "Malik Dia",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 0.0
+    },
+    {
+     "team": "NO",
+     "player": "Jaron Pierre Jr.",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 0.0
+    }
+   ],
+   "home_games": 30,
+   "away_games": 32,
+   "early_estimate": false,
+   "pre_report": false
+  },
+  {
+   "game_id": 401910191,
+   "tip_utc": "2026-12-27T00:00:00Z",
+   "home": "ORL",
+   "away": "TOR",
+   "neutral": false,
+   "model_p_home": 0.6491,
+   "model_spread_home": -5.2,
+   "model_as_of": "2026-12-26T11:00:20+00:00",
+   "injury_report_at": "2026-12-26T11:00:00+00:00",
+   "injuries": [
+    {
+     "team": "ORL",
+     "player": "Paolo Banchero",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 38.0
+    },
+    {
+     "team": "ORL",
+     "player": "Franz Wagner",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 26.7
+    },
+    {
+     "team": "ORL",
+     "player": "Goga Bitadze",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 14.7
+    },
+    {
+     "team": "ORL",
+     "player": "Jonathan Isaac",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 8.8
+    },
+    {
+     "team": "ORL",
+     "player": "Jase Richardson",
+     "status": "Questionable",
+     "p_plays": 0.54,
+     "proj_min": 7.7
+    },
+    {
+     "team": "ORL",
+     "player": "Noah Penda",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 6.1
+    },
+    {
+     "team": "ORL",
+     "player": "Izaiyah Nelson",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 0.0
+    },
+    {
+     "team": "TOR",
+     "player": "Scottie Barnes",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 36.4
+    },
+    {
+     "team": "TOR",
+     "player": "Kawhi Leonard",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 32.3
+    },
+    {
+     "team": "TOR",
+     "player": "Jakob Poeltl",
+     "status": "Questionable",
+     "p_plays": 0.54,
+     "proj_min": 18.9
+    },
+    {
+     "team": "TOR",
+     "player": "Jamison Battle",
+     "status": "Questionable",
+     "p_plays": 0.54,
+     "proj_min": 8.9
+    },
+    {
+     "team": "TOR",
+     "player": "Trayce Jackson-Davis",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 4.7
+    },
+    {
+     "team": "TOR",
+     "player": "Jaden Bradley",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 0.0
+    }
+   ],
+   "home_games": 29,
+   "away_games": 30,
+   "early_estimate": false,
+   "pre_report": false
+  },
+  {
+   "game_id": 401910192,
+   "tip_utc": "2026-12-27T01:00:00Z",
+   "home": "CHI",
+   "away": "DET",
+   "neutral": false,
+   "model_p_home": 0.3962,
+   "model_spread_home": 3.6,
+   "model_as_of": "2026-12-26T11:00:20+00:00",
+   "injury_report_at": "2026-12-26T11:00:00+00:00",
+   "injuries": [
+    {
+     "team": "CHI",
+     "player": "Patrick Williams",
+     "status": "Questionable",
+     "p_plays": 0.54,
+     "proj_min": 25.4
+    },
+    {
+     "team": "CHI",
+     "player": "Jalen Smith",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 22.7
+    },
+    {
+     "team": "CHI",
+     "player": "Noa Essengue",
+     "status": "Questionable",
+     "p_plays": 0.54,
+     "proj_min": 3.0
+    },
+    {
+     "team": "DET",
+     "player": "Cade Cunningham",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 41.4
+    },
+    {
+     "team": "DET",
+     "player": "Jalen Duren",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 29.9
+    },
+    {
+     "team": "DET",
+     "player": "Taurean Prince",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 29.6
+    },
+    {
+     "team": "DET",
+     "player": "Isaac Jones",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 5.2
+    },
+    {
+     "team": "DET",
+     "player": "Ugonna Onyenso",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 0.0
+    }
+   ],
+   "home_games": 30,
+   "away_games": 30,
+   "early_estimate": false,
+   "pre_report": false
+  },
+  {
+   "game_id": 401910193,
+   "tip_utc": "2026-12-27T01:00:00Z",
+   "home": "DAL",
+   "away": "PHX",
+   "neutral": false,
+   "model_p_home": 0.2365,
+   "model_spread_home": 9.8,
+   "model_as_of": "2026-12-26T11:00:20+00:00",
+   "injury_report_at": "2026-12-26T11:00:00+00:00",
+   "injuries": [
+    {
+     "team": "DAL",
+     "player": "Kyrie Irving",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 36.0
+    },
+    {
+     "team": "DAL",
+     "player": "P.J. Washington",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 31.4
+    },
+    {
+     "team": "DAL",
+     "player": "Naji Marshall",
+     "status": "Questionable",
+     "p_plays": 0.54,
+     "proj_min": 30.4
+    },
+    {
+     "team": "DAL",
+     "player": "Caleb Martin",
+     "status": "Available",
+     "p_plays": 0.79,
+     "proj_min": 18.0
+    },
+    {
+     "team": "DAL",
+     "player": "Dereck Lively II",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 17.1
+    },
+    {
+     "team": "DAL",
+     "player": "Jett Howard",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 10.5
+    },
+    {
+     "team": "PHX",
+     "player": "Dillon Brooks",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 33.6
+    },
+    {
+     "team": "PHX",
+     "player": "Collin Gillespie",
+     "status": "Questionable",
+     "p_plays": 0.54,
+     "proj_min": 24.2
+    },
+    {
+     "team": "PHX",
+     "player": "Mark Williams",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 21.2
+    },
+    {
+     "team": "PHX",
+     "player": "Koa Peat",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 0.0
+    }
+   ],
+   "home_games": 29,
+   "away_games": 30,
+   "early_estimate": false,
+   "pre_report": false
+  },
+  {
+   "game_id": 401910194,
+   "tip_utc": "2026-12-27T03:30:00Z",
+   "home": "LAC",
+   "away": "MEM",
+   "neutral": false,
+   "model_p_home": 0.6181,
+   "model_spread_home": -4.1,
+   "model_as_of": "2026-12-26T11:00:20+00:00",
+   "injury_report_at": "2026-12-26T11:00:00+00:00",
+   "injuries": [
+    {
+     "team": "LAC",
+     "player": "Darius Garland",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 30.9
+    },
+    {
+     "team": "LAC",
+     "player": "Bradley Beal",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 24.8
+    },
+    {
+     "team": "LAC",
+     "player": "Jordan Miller",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 23.3
+    },
+    {
+     "team": "LAC",
+     "player": "Isaiah Jackson",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 18.2
+    },
+    {
+     "team": "MEM",
+     "player": "GG Jackson",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 25.1
+    },
+    {
+     "team": "MEM",
+     "player": "Ty Jerome",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 24.0
+    },
+    {
+     "team": "MEM",
+     "player": "Quinten Post",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 17.7
+    },
+    {
+     "team": "MEM",
+     "player": "Karim Lopez",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 0.0
+    },
+    {
+     "team": "MEM",
+     "player": "Richie Saunders",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 0.0
+    }
+   ],
+   "home_games": 29,
+   "away_games": 32,
+   "early_estimate": false,
+   "pre_report": false
+  }
+ ]
+}
