@@ -1,0 +1,389 @@
+{
+ "generated_at": "2027-01-01T11:01:11+00:00",
+ "date": "2027-01-01",
+ "early_label_games": 10,
+ "games": [
+  {
+   "game_id": 401910235,
+   "tip_utc": "2027-01-01T22:00:00Z",
+   "home": "WSH",
+   "away": "SA",
+   "neutral": false,
+   "model_p_home": 0.1292,
+   "model_spread_home": 15.4,
+   "model_as_of": "2027-01-01T11:01:11+00:00",
+   "injury_report_at": "2027-01-01T11:00:00+00:00",
+   "injuries": [
+    {
+     "team": "WSH",
+     "player": "Anthony Davis",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 33.3
+    },
+    {
+     "team": "WSH",
+     "player": "Will Riley",
+     "status": "Questionable",
+     "p_plays": 0.54,
+     "proj_min": 32.6
+    },
+    {
+     "team": "WSH",
+     "player": "Jamir Watkins",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 24.7
+    },
+    {
+     "team": "WSH",
+     "player": "Justin Champagnie",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 24.0
+    },
+    {
+     "team": "WSH",
+     "player": "Alex Sarr",
+     "status": "Questionable",
+     "p_plays": 0.54,
+     "proj_min": 21.8
+    },
+    {
+     "team": "WSH",
+     "player": "Kyshawn George",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 20.1
+    },
+    {
+     "team": "WSH",
+     "player": "Tristan Vukcevic",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 17.5
+    }
+   ],
+   "home_games": 31,
+   "away_games": 33,
+   "early_estimate": false,
+   "pre_report": false
+  },
+  {
+   "game_id": 401910236,
+   "tip_utc": "2027-01-02T00:30:00Z",
+   "home": "DET",
+   "away": "ORL",
+   "neutral": false,
+   "model_p_home": 0.6397,
+   "model_spread_home": -4.9,
+   "model_as_of": "2027-01-01T11:01:11+00:00",
+   "injury_report_at": "2027-01-01T11:00:00+00:00",
+   "injuries": [
+    {
+     "team": "DET",
+     "player": "Cade Cunningham",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 41.4
+    },
+    {
+     "team": "DET",
+     "player": "Elijah Harkless",
+     "status": "Questionable",
+     "p_plays": 0.54,
+     "proj_min": 31.0
+    },
+    {
+     "team": "DET",
+     "player": "Taurean Prince",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 29.6
+    },
+    {
+     "team": "DET",
+     "player": "John Collins",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 24.5
+    },
+    {
+     "team": "DET",
+     "player": "Ugonna Onyenso",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 0.0
+    }
+   ],
+   "home_games": 30,
+   "away_games": 29,
+   "early_estimate": false,
+   "pre_report": false
+  },
+  {
+   "game_id": 401910237,
+   "tip_utc": "2027-01-02T00:30:00Z",
+   "home": "TOR",
+   "away": "LAC",
+   "neutral": false,
+   "model_p_home": 0.5399,
+   "model_spread_home": -1.4,
+   "model_as_of": "2027-01-01T11:01:11+00:00",
+   "injury_report_at": "2027-01-01T11:00:00+00:00",
+   "injuries": [
+    {
+     "team": "TOR",
+     "player": "Scottie Barnes",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 36.4
+    },
+    {
+     "team": "TOR",
+     "player": "Kawhi Leonard",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 32.3
+    },
+    {
+     "team": "TOR",
+     "player": "Immanuel Quickley",
+     "status": "Questionable",
+     "p_plays": 0.54,
+     "proj_min": 28.3
+    },
+    {
+     "team": "TOR",
+     "player": "Jakob Poeltl",
+     "status": "Questionable",
+     "p_plays": 0.54,
+     "proj_min": 18.9
+    },
+    {
+     "team": "TOR",
+     "player": "Trayce Jackson-Davis",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 4.7
+    }
+   ],
+   "home_games": 30,
+   "away_games": 29,
+   "early_estimate": false,
+   "pre_report": false
+  },
+  {
+   "game_id": 401910238,
+   "tip_utc": "2027-01-02T01:00:00Z",
+   "home": "MIL",
+   "away": "PHI",
+   "neutral": false,
+   "model_p_home": 0.1217,
+   "model_spread_home": 15.9,
+   "model_as_of": "2027-01-01T11:01:11+00:00",
+   "injury_report_at": "2027-01-01T11:00:00+00:00",
+   "injuries": [
+    {
+     "team": "PHI",
+     "player": "VJ Edgecombe",
+     "status": "Questionable",
+     "p_plays": 0.54,
+     "proj_min": 37.2
+    },
+    {
+     "team": "PHI",
+     "player": "Kentavious Caldwell-Pope",
+     "status": "Questionable",
+     "p_plays": 0.54,
+     "proj_min": 22.8
+    },
+    {
+     "team": "PHI",
+     "player": "Ariel Hukporti",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 7.5
+    }
+   ],
+   "home_games": 32,
+   "away_games": 30,
+   "early_estimate": false,
+   "pre_report": false
+  },
+  {
+   "game_id": 401910239,
+   "tip_utc": "2027-01-02T01:30:00Z",
+   "home": "HOU",
+   "away": "DAL",
+   "neutral": false,
+   "model_p_home": 0.9635,
+   "model_spread_home": -24.4,
+   "model_as_of": "2027-01-01T11:01:11+00:00",
+   "injury_report_at": "2027-01-01T11:00:00+00:00",
+   "injuries": [
+    {
+     "team": "HOU",
+     "player": "Tari Eason",
+     "status": "Questionable",
+     "p_plays": 0.54,
+     "proj_min": 30.1
+    },
+    {
+     "team": "HOU",
+     "player": "Julian Phillips",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 8.7
+    },
+    {
+     "team": "DAL",
+     "player": "Kyrie Irving",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 36.0
+    },
+    {
+     "team": "DAL",
+     "player": "Cooper Flagg",
+     "status": "Doubtful",
+     "p_plays": 0.02,
+     "proj_min": 31.8
+    },
+    {
+     "team": "DAL",
+     "player": "P.J. Washington",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 31.4
+    },
+    {
+     "team": "DAL",
+     "player": "Daniel Gafford",
+     "status": "Doubtful",
+     "p_plays": 0.02,
+     "proj_min": 22.9
+    },
+    {
+     "team": "DAL",
+     "player": "Caleb Martin",
+     "status": "Doubtful",
+     "p_plays": 0.02,
+     "proj_min": 18.0
+    },
+    {
+     "team": "DAL",
+     "player": "Dereck Lively II",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 17.1
+    },
+    {
+     "team": "DAL",
+     "player": "Jett Howard",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 10.5
+    },
+    {
+     "team": "DAL",
+     "player": "Tobi Lawal",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 0.0
+    }
+   ],
+   "home_games": 30,
+   "away_games": 29,
+   "early_estimate": false,
+   "pre_report": false
+  },
+  {
+   "game_id": 401910240,
+   "tip_utc": "2027-01-02T02:30:00Z",
+   "home": "UTAH",
+   "away": "BOS",
+   "neutral": false,
+   "model_p_home": 0.2074,
+   "model_spread_home": 11.1,
+   "model_as_of": "2027-01-01T11:01:11+00:00",
+   "injury_report_at": "2027-01-01T11:00:00+00:00",
+   "injuries": [
+    {
+     "team": "UTAH",
+     "player": "Ace Bailey",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 31.7
+    },
+    {
+     "team": "UTAH",
+     "player": "Jusuf Nurkic",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 28.4
+    },
+    {
+     "team": "UTAH",
+     "player": "Jaxson Hayes",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 16.3
+    },
+    {
+     "team": "UTAH",
+     "player": "Josh Green",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 10.9
+    },
+    {
+     "team": "UTAH",
+     "player": "Chucky Hepburn",
+     "status": "Questionable",
+     "p_plays": 0.54,
+     "proj_min": 6.5
+    },
+    {
+     "team": "UTAH",
+     "player": "Harrison Ingram",
+     "status": "Questionable",
+     "p_plays": 0.54,
+     "proj_min": 5.0
+    },
+    {
+     "team": "UTAH",
+     "player": "Darryn Peterson",
+     "status": "Out",
+     "p_plays": 0.0,
+     "proj_min": 0.0
+    },
+    {
+     "team": "BOS",
+     "player": "Jayson Tatum",
+     "status": "Questionable",
+     "p_plays": 0.54,
+     "proj_min": 36.2
+    },
+    {
+     "team": "BOS",
+     "player": "Devin Carter",
+     "status": "Doubtful",
+     "p_plays": 0.02,
+     "proj_min": 28.7
+    },
+    {
+     "team": "BOS",
+     "player": "Mitchell Robinson",
+     "status": "Questionable",
+     "p_plays": 0.54,
+     "proj_min": 13.6
+    }
+   ],
+   "home_games": 31,
+   "away_games": 31,
+   "early_estimate": false,
+   "pre_report": false
+  }
+ ]
+}
